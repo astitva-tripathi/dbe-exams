@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IIMB BBA (DBE) Term 1 — Editorial Study Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="scroll-ux.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="scroll-progress-track"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+  <header class="nav-bar">
+    <a class="wordmark" href="index.html">
+      <span class="wordmark-dot"></span>
+      <span>IIMB DBE · Term 1</span>
+    </a>
+    <nav class="nav-center">
+      <a class="nav-text-link" href="index.html#deck">Subjects</a>
+      <a class="nav-text-link" href="index.html#roadmap">Zero-Start Plan</a>
+      <a class="nav-text-link" href="sources/iimb-fy1-notebooklm.html">40 NotebookLMs</a>
+      <a class="nav-text-link" href="sources/index.html">Sources</a>
+      <a class="nav-text-link" href="hostinger-guide.html">Deploy</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill-btn" type="button" data-open-cmd>Search <span class="kbd">⌘K</span></button>
+      <button class="pill-btn" id="themeToggle" type="button">☀ Paper</button>
+    </div>
+  </header>
+
+  <!-- ACT I: CINEMATIC EDITORIAL HERO -->
+  <section class="hero-stage wrap" id="hero" data-glow-a="rgba(229, 181, 103, 0.11)" data-glow-b="rgba(96, 165, 250, 0.08)">
+    <div class="reveal">
+      <span class="eyebrow">IIM Bangalore · BBA (DBE) · Term 01</span>
+      <h1 class="display-h1">Zero lectures watched.<br>Every subject <em>distilled.</em></h1>
+      <p class="lead">A calm, distraction-free study portal built from your entire Term-1 notebook. Plain-English stories first, dedicated reading rooms per subject, 40 NotebookLM workspaces, and every citation linked to its own reference file.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a class="pill-btn solid" href="#deck">Explore 6 Core Subjects ↓</a>
+        <a class="pill-btn" href="sources/iimb-fy1-notebooklm.html">✦ 40 NotebookLM Links</a>
+        <a class="pill-btn" href="hostinger-guide.html">GitHub &amp; Hostinger Guide</a>
+      </div>
+    </div>
+
+    <div class="hero-meta-strip reveal reveal-delay-2">
+      <div class="meta-stat"><strong>06 + 1</strong><span>Dedicated Reading Rooms</span></div>
+      <div class="meta-stat"><strong>40</strong><span>Verified NotebookLM Links</span></div>
+      <div class="meta-stat"><strong>1,000+</strong><span>Audited PYQs Mapped</span></div>
+      <div class="meta-stat"><strong>22</strong><span>Separate Cited Source Files</span></div>
+    </div>
+
+    <a class="scroll-cue" href="#deck" aria-label="Scroll to subjects">
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- ACT II: HORIZONTAL SCROLL-SNAP SUBJECT DECK -->
+  <section class="band" id="deck" data-glow-a="rgba(96, 165, 250, 0.09)">
+    <div class="wrap">
+      <div class="deck-header reveal">
+        <div>
+          <span class="eyebrow">Horizontal Subject Deck · Scroll or Swipe</span>
+          <h2 class="editorial-h2" style="margin-bottom:0;">Pick a room. Study in <em>silence.</em></h2>
+        </div>
+        <div class="deck-controls">
+          <button class="deck-arrow" id="deckPrev" type="button" aria-label="Previous subjects">←</button>
+          <button class="deck-arrow" id="deckNext" type="button" aria-label="Next subjects">→</button>
+        </div>
+      </div>
+      <div class="snap-rail reveal reveal-delay-1" id="subjectSnapRail">
+        <a class="subject-tile" href="subjects/financial-statements.html" style="--tile-accent:rgba(229,181,103,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">01</span>
+        <span class="tile-code">FA11x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Financial Statements</h3>
+        <p>Read P&amp;L, Balance Sheet &amp; Cash Flow from zero commerce background.</p>
+      </div>
+      <div class="tile-foot">
+        <span>8 Modules · 412 Qs · <span data-subject-key="fsbp" data-subject-total="8">0/8</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/business-statistics.html" style="--tile-accent:rgba(96,165,250,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">02</span>
+        <span class="tile-code">DS11x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Business Statistics</h3>
+        <p>Describe, weigh chance, count &amp; measure with 10-sec distribution picker.</p>
+      </div>
+      <div class="tile-foot">
+        <span>4 Modules · 217 PYQs · <span data-subject-key="bse" data-subject-total="4">0/4</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/marketing-fundamentals.html" style="--tile-accent:rgba(251,113,133,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">03</span>
+        <span class="tile-code">MK11x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Marketing Fundamentals</h3>
+        <p>5Cs, STP, B2B Resonating Focus, 6 cases &amp; 18-term vocabulary shield.</p>
+      </div>
+      <div class="tile-foot">
+        <span>8 Modules · 100 PYQs · <span data-subject-key="mf" data-subject-total="8">0/8</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/entrepreneurship.html" style="--tile-accent:rgba(74,222,128,0.16);">
+      <div class="tile-top">
+        <span class="tile-num">04</span>
+        <span class="tile-code">EP12x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Entrepreneurship</h3>
+        <p>NBE vs OBE, Corridor Principle, 5 social models &amp; 22 Indian founder cases.</p>
+      </div>
+      <div class="tile-foot">
+        <span>4 Modules · 85 PYQs · <span data-subject-key="eie" data-subject-total="4">0/4</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/creative-mindset.html" style="--tile-accent:rgba(192,132,252,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">05</span>
+        <span class="tile-code">EP11x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Creative Mindset</h3>
+        <p>Novelty+Utility, System 1/2, Flow, CPS, Six Hats &amp; 10 ideation tools.</p>
+      </div>
+      <div class="tile-foot">
+        <span>4 Modules · 10 Tools · <span data-subject-key="cm" data-subject-total="4">0/4</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/business-communication.html" style="--tile-accent:rgba(245,158,11,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">06</span>
+        <span class="tile-code">AE11x</span>
+      </div>
+      <div class="tile-body">
+        <h3>Business Comm – I</h3>
+        <p>Collective nouns, OBC paragraphs, punctuation beats &amp; 115 audited PYQs.</p>
+      </div>
+      <div class="tile-foot">
+        <span>4 Modules · 115 PYQs · <span data-subject-key="fbc" data-subject-total="4">0/4</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+<a class="subject-tile" href="subjects/evolution-of-business.html" style="--tile-accent:rgba(45,212,191,0.18);">
+      <div class="tile-top">
+        <span class="tile-num">07</span>
+        <span class="tile-code">Masterlink</span>
+      </div>
+      <div class="tile-body">
+        <h3>Evolution of Business</h3>
+        <p>4 dedicated NotebookLM workspaces from your Masterlink PDF.</p>
+      </div>
+      <div class="tile-foot">
+        <span>4 Notebooks · <span data-subject-key="ebm" data-subject-total="1">0/1</span></span>
+        <span class="tile-arrow">Enter →</span>
+      </div>
+    </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT III: STICKY STACKED ZERO-BACKGROUND ROADMAP -->
+  <section class="band" id="roadmap" data-glow-a="rgba(229, 181, 103, 0.1)">
+    <div class="wrap">
+      <div class="scrolly-chapter" style="border-top:none;padding:0;">
+        <div class="scrolly-sticky reveal">
+          <span class="eyebrow">Never Studied Before? Start Here</span>
+          <h2 class="editorial-h2">Three calm beats to go from <em>zero to exam-ready.</em></h2>
+          <p style="color:var(--text-soft);margin-bottom:20px;">Instead of dumping 300 pages on one screen, follow this 10-hour weekly cadence and 15-day sprint blueprint pulled directly from your study plans.</p>
+          <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/major-subjects-plan.html">↗ Study Plan &amp; MCP Playbook</a>
+<a class="cite-link" href="sources/study-companion-dungeon.html">↗ Companion &amp; Dungeon</a>
+<a class="cite-link" href="sources/acedbe-portal.html">↗ AceDBE Portal</a></div>
+        </div>
+
+        <div class="stack-wrapper">
+          <div class="stack-card reveal" style="--i:0;">
+            <span class="stack-step">Step 01 · Story Before Formula</span>
+            <h3>Read the everyday analogy first.</h3>
+            <p style="color:var(--text-soft);margin:0;">Every reading room opens with a real-life story — a college fest bracelet stall for Accounting, a D2C snack brand for Statistics, or "Lowkey Roses" for Marketing. Once the intuition clicks, formulas stop feeling abstract.</p>
+          </div>
+
+          <div class="stack-card reveal" style="--i:1;">
+            <span class="stack-step">Step 02 · The 10-Hour Weekly Split</span>
+            <h3>Protect rhythm over marathons.</h3>
+            <div class="table-shell" style="margin:12px 0 0;"><table>
+              <thead><tr><th>Block</th><th>Time</th><th>Focus</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Current + Backlog</strong></td><td>4h + 2h</td><td>High-weight modules first (Stats M3, Mktg M5 B2B, EIE M2–4, FSBP M1–2 &amp; M8).</td></tr>
+                <tr><td><strong>Active PYQs</strong></td><td>2h</td><td>Attempt MCQs blind, log distractor errors, pair with Dungeon daily streaks.</td></tr>
+                <tr><td><strong>Revision + Buffer</strong></td><td>1h + 1h</td><td>Scan red exam-trap boxes &amp; drill weak spots inside NotebookLM.</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+
+          <div class="stack-card reveal" style="--i:2;">
+            <span class="stack-step">Step 03 · 15-Day Sprint Sequence</span>
+            <h3>Pair heavy quant with light narrative.</h3>
+            <p style="color:var(--text-soft);margin:0;"><strong>Days 1–3:</strong> Stats M1 + FSBP M1–2 · <strong>Days 4–6:</strong> Stats M2 + FSBP M3–4 · <strong>Days 7–9:</strong> Stats M3 + FSBP M5–6 · <strong>Days 10–12:</strong> Stats M4 + FSBP M7–8 · <strong>Days 13–15:</strong> Full mocks + rapid sweeps of Marketing, Entrepreneurship, Creative Mindset &amp; Business Communication.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT IV: STICKY SPLIT-SCREEN CHAPTER SHOWCASE -->
+  <section class="band" id="chapters">
+    <div class="wrap">
+      <div class="reveal" style="margin-bottom:28px;">
+        <span class="eyebrow">Scrollytelling Course Atlas</span>
+        <h2 class="editorial-h2">The entire term, <em>chapter by chapter.</em></h2>
+        <p class="lead" style="margin-bottom:0;">Skim the mental model, highest-weight core, and biggest exam trap as you scroll — then step into any subject's full distraction-free reading studio.</p>
+      </div>
+
+      
+    <article class="scrolly-chapter" id="ch-01" data-glow-a="rgba(229,181,103,0.11)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">01</div>
+        <span class="eyebrow">FA11x · Accounting</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Financial Statements &amp; Business Performance</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">Start with a college fest bracelet stall — end reading real annual reports with confidence.</p>
+        <a class="pill-btn solid" href="subjects/financial-statements.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/fsbp-beginner-guide.html">↗ 412-Q Guide</a>
+<a class="cite-link" href="sources/fsbp-notes.html">↗ FA11x Notes</a>
+<a class="cite-link" href="sources/iimb-fy1-notebooklm.html">↗ Masterlink PDF</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>DEAD CLIC &amp; Snapshot vs Movie</h4>
+          <p>Debits raise Expenses, Assets &amp; Drawings; Credits raise Liabilities, Income &amp; Capital. Balance Sheet is a snapshot; P&amp;L and Cash Flow are movies.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>FIFO vs LIFO &amp; SLM vs WDV</h4>
+          <p>In rising prices, FIFO reports lowest COGS and highest profit (LIFO is banned under Ind AS/IFRS). Straight-line spreads evenly; WDV front-loads depreciation.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Exam Trap</div>
+          <h4>Liquidity ≠ Profitability</h4>
+          <p>Profitable firms can still run out of cash. Always check Current Ratio, Operating Cash Flow, and trace ROE via the River Analogy.</p>
+        </div>
+      </div>
+    </article>
+    <article class="scrolly-chapter" id="ch-02" data-glow-a="rgba(96,165,250,0.11)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">02</div>
+        <span class="eyebrow">DS11x · Statistics</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Business Statistics for Entrepreneurs I</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">Four modules in four words: M1 describes, M2 weighs chance, M3 counts, M4 measures.</p>
+        <a class="pill-btn solid" href="subjects/business-statistics.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/bse-beginner-guide.html">↗ 217-PYQ Guide</a>
+<a class="cite-link" href="sources/bse-master-guide.html">↗ Master Guide</a>
+<a class="cite-link" href="sources/bse-official-formulae.html">↗ Official Sheet</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>10-Second Distribution Picker</h4>
+          <p>Countable fixed trials → Binomial. Counts per time/space → Poisson (rescale Λ = λt!). Equally likely range → Uniform. Wait time → Exponential (Memoryless). Bell curve → Normal.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>Module 3 Carries ~32% Weight</h4>
+          <p>Master Binomial complements P(Y ≥ k) = 1 − P(Y ≤ k−1), Poisson rate scaling, and ±0.5 continuity correction for Normal approximation.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Exam Trap</div>
+          <h4>Mutually Exclusive ≠ Independent</h4>
+          <p>And for an average of n iid observations, SD shrinks by √n (quadruple n to halve SD — never divide by n!).</p>
+        </div>
+      </div>
+    </article>
+    <article class="scrolly-chapter" id="ch-03" data-glow-a="rgba(251,113,133,0.11)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">03</div>
+        <span class="eyebrow">MK11x · Marketing</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Marketing Fundamentals</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">From &#x27;Lowkey Roses&#x27; on campus to B2B Resonating Focus, Santoor repositioning, and 18 exam-only terms.</p>
+        <a class="pill-btn solid" href="subjects/marketing-fundamentals.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/mf-master-guide.html">↗ 100-PYQ Guide</a>
+<a class="cite-link" href="sources/mf-playbook.html">↗ Last-Night Playbook</a>
+<a class="cite-link" href="sources/iimb-fy1-notebooklm.html">↗ 15 NotebookLMs</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>5Cs → STP → 4Ps / 7Ps</h4>
+          <p>Marketers never create needs; they shape wants. Segment customers (not products), target High-Entry / Low-Exit industries, and occupy the prospect&#x27;s mind with POP + POD.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>B2B Strategy (16 of 100 PYQs!)</h4>
+          <p>Stop pitching &#x27;All Benefits&#x27; feature lists (why MediQuip lost). Win with Resonating Focus: prove 1–2 quantified financial KPIs that move the buyer&#x27;s ROI.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Exam Trap</div>
+          <h4>Card 12 Vocabulary Shield</h4>
+          <p>21 PYQs test concepts outside lecture transcripts: CLV, SOV, ROMI, Flighting, Fighter Brand, Disintermediation, Blue Ocean, and Credence services.</p>
+        </div>
+      </div>
+    </article>
+    <article class="scrolly-chapter" id="ch-04" data-glow-a="rgba(74,222,128,0.10)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">04</div>
+        <span class="eyebrow">EP12x · Entrepreneurship</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Exploration into Entrepreneurship</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">No &#x27;entrepreneur gene&#x27; — just a teachable method of acting under uncertainty across 22 Indian cases.</p>
+        <a class="pill-btn solid" href="subjects/entrepreneurship.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/eie-master-guide.html">↗ 85-PYQ Guide</a>
+<a class="cite-link" href="sources/eie-playbook.html">↗ 22-Case Wall</a>
+<a class="cite-link" href="sources/eie-notes-handwritten.html">↗ Flowcharts</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>Corridor Principle &amp; Plunge ≠ Destiny</h4>
+          <p>Enter one small corridor and hidden opportunities appear. Accidental or necessity starts (RedBus, Instant Pot) scale just as big as deliberate plans.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>5 Social Business Models</h4>
+          <p>Social enterprises buy from or sell to low-income households sustainably: Cross-Subsidy (Shankara), Cooperative (Amul, Lijjat), For-Profit (Rescript), FPO (FarmVeda), Circular (Saahas).</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Exam Trap</div>
+          <h4>Reversibility &amp; Moonlighting IP</h4>
+          <p>Most → Least reversible: Moonlighting → Home bootstrap → Savings → VC moonshot. Warning: same-domain moonlighting violates Duty of Loyalty &amp; IP even off-hours.</p>
+        </div>
+      </div>
+    </article>
+    <article class="scrolly-chapter" id="ch-05" data-glow-a="rgba(192,132,252,0.11)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">05</div>
+        <span class="eyebrow">EP11x · Creativity</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Creativity Mindset for Innovation &amp; Imagination</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">Creativity = Novelty + Utility. Spend 60–70% of your effort framing the root cause.</p>
+        <a class="pill-btn solid" href="subjects/creative-mindset.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/cm-notes-mindmaps.html">↗ Notes &amp; Toolkit</a>
+<a class="cite-link" href="sources/iimb-fy1-notebooklm.html">↗ 5 NotebookLMs</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>System 2, Flow &amp; ITC Resilience</h4>
+          <p>Engage slow deliberate System 2 to break mental ruts. Balance challenge &amp; skill for Flow. Handle pushback with ITC: Ignore 50%, Tolerate 40%, Confront 10%.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>3-Stage CPS &amp; 10 Ideation Tools</h4>
+          <p>Explore (5 Whys, Fishbone, Stakeholder/Journey Map) → Ideate (SCAMPER, Lateral Thinking, Blue Ocean, TOC, Nine Windows TRIZ, Biomimicry, Extremes) → Validate (Pareto, MECE).</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Pitching</div>
+          <h4>SCQA, Pyramid &amp; Adding Gains</h4>
+          <p>Never remove detractors — add gains (mirrors in lifts). Communicate with SCQA, Pyramid Principle (answer first), SUCCESS, and FAB.</p>
+        </div>
+      </div>
+    </article>
+    <article class="scrolly-chapter" id="ch-06" data-glow-a="rgba(245,158,11,0.11)">
+      <div class="scrolly-sticky reveal">
+        <div class="ghost-numeral">06</div>
+        <span class="eyebrow">AE11x · Communication</span>
+        <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Foundations of Business Communication – I</h2>
+        <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">Words → Sentences → OBC Paragraphs → 3-Beat Punctuation Mechanics, audited across 115 PYQs.</p>
+        <a class="pill-btn solid" href="subjects/business-communication.html">Open Full Reading Studio →</a>
+        <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="sources/fbc-playbook.html">↗ 115-PYQ Playbook</a>
+<a class="cite-link" href="sources/fbc-notes-quiz.html">↗ AE11x Notes &amp; Quiz</a>
+<a class="cite-link" href="sources/iimb-fy1-notebooklm.html">↗ 4 NotebookLMs</a></div>
+      </div>
+      <div class="scrolly-stream">
+        <div class="story-beat reveal">
+          <div class="beat-label">Mental Model</div>
+          <h4>OBC Paragraph &amp; 6-Step Process</h4>
+          <p>Opening (YOUR claim, never a quote) → Body (evidence + &#x27;So What?&#x27;) → Close (1 sentence). Never merge Draft, Review, and Edit.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">High-Yield Core</div>
+          <h4>Business Report Anatomy &amp; Mechanics</h4>
+          <p>TOC is Prefatory; Appendix &amp; Index are Trailing. Pause hierarchy: Period (3 beats) &gt; Semicolon (2) &gt; Comma (1). Spell out 0–9; use 528 BCE and AD 2024.</p>
+        </div>
+<div class="story-beat reveal">
+          <div class="beat-label">Exam Trap</div>
+          <h4>Top 4 FBC-1 Score-Killers</h4>
+          <p>Collective nouns take singular verbs (&#x27;committee is&#x27;). Never pair &#x27;Although + but&#x27;. Cut &#x27;innovative and new&#x27;. Distinguish &#x27;its&#x27; (possessive) from &#x27;it&#x27;s&#x27; (it is).</p>
+        </div>
+      </div>
+    </article>
+
+      <!-- Reference Chapter 07: EBM + Archive CTA -->
+      <article class="scrolly-chapter" id="ch-07" data-glow-a="rgba(45, 212, 191, 0.11)">
+        <div class="scrolly-sticky reveal">
+          <div class="ghost-numeral">07</div>
+          <span class="eyebrow">Masterlink Reference</span>
+          <h2 class="editorial-h2" style="font-size:clamp(1.9rem,3.4vw,2.7rem);">Evolution of Business &amp; Complete Source Vault</h2>
+          <p style="color:var(--text-soft);margin:0 0 22px;font-size:0.95rem;">Access all 4 Evolution of Business &amp; Markets NotebookLM workspaces, the full 40-link Masterlink PDF page, and all 22 dedicated source files.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="pill-btn solid" href="subjects/evolution-of-business.html">Open EBM Notebooks →</a>
+            <a class="pill-btn" href="sources/index.html">Browse 22 Source Files</a>
+          </div>
+        </div>
+        <div class="scrolly-stream">
+          <div class="story-beat reveal">
+            <div class="beat-label">Direct NotebookLM Launchpad</div>
+            <h4>Evolution of Business &amp; Markets (Modules 1–4)</h4>
+            <div class="nlm-strip"><a class="nlm-link" href="https://notebooklm.google.com/notebook/fa2f5c1d-8964-4a58-840e-e3b1130c8d4a" target="_blank" rel="noopener noreferrer">✦ M1 · Evolution of Business &amp; Markets ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/0333051e-1eba-4317-853c-13bb10ee2669" target="_blank" rel="noopener noreferrer">✦ M2 · Evolution of Business &amp; Markets ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/125f6bf1-4944-4ca5-b006-795d58437106" target="_blank" rel="noopener noreferrer">✦ M3 · Evolution of Business &amp; Markets ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/b93bc1b4-0078-4cba-a11d-8050c416c3df" target="_blank" rel="noopener noreferrer">✦ M4 · Evolution of Business &amp; Markets ↗</a></div>
+          </div>
+          <div class="story-beat reveal">
+            <div class="beat-label">Zero-Clutter Traceability</div>
+            <h4>22 Separate Cited Source Files</h4>
+            <p>Every PDF, handwritten note, quiz bank, and web portal from your notebook lives in its own clean page under <code>/sources/</code>. Press <code>⌘K</code> anytime to jump straight to any formula, case study, or source file.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>IIM Bangalore BBA (DBE) · Term 1 Editorial Study Companion</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sources/iimb-fy1-notebooklm.html">40 NotebookLM Masterlinks</a>
+        <a href="sources/index.html">All 22 Cited Source Files</a>
+        <a href="hostinger-guide.html">GitHub &amp; Hostinger Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  
+<nav class="glass-dock" aria-label="Quick Navigation">
+  <a class="dock-item" href="#hero">Top</a>
+  <a class="dock-item" href="#deck">Subjects</a>
+  <a class="dock-item" href="#roadmap">Plan</a>
+  <a class="dock-item" href="#chapters">Chapters</a>
+  <span class="dock-sep"></span>
+  <button class="dock-item" type="button" data-open-cmd>⌘K Search</button>
+  <span class="dock-sep"></span>
+  <span class="dock-progress" data-global-progress>0% · 0/32</span>
+</nav>
+
+
+  <!-- ⌘K Command Palette -->
+  <div class="cmd-overlay" id="cmdOverlay" role="dialog" aria-modal="true" aria-label="Quick Search">
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <span style="color:var(--accent);">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Jump to any subject, formula, case, or source file..." autocomplete="off">
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

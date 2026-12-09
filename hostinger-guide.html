@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deploy on GitHub &amp; Hostinger — IIMB BBA (DBE) Term 1</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="scroll-ux.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="scroll-progress-track"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+  <header class="nav-bar">
+    <a class="wordmark" href="index.html">
+      <span class="wordmark-dot"></span>
+      <span>IIMB DBE · Term 1</span>
+    </a>
+    <nav class="nav-center">
+      <a class="nav-text-link" href="index.html#deck">Subjects</a>
+      <a class="nav-text-link" href="index.html#roadmap">Zero-Start Plan</a>
+      <a class="nav-text-link" href="sources/iimb-fy1-notebooklm.html">40 NotebookLMs</a>
+      <a class="nav-text-link" href="sources/index.html">Sources</a>
+      <a class="nav-text-link" href="hostinger-guide.html">Deploy</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill-btn" type="button" data-open-cmd>Search <span class="kbd">⌘K</span></button>
+      <button class="pill-btn" id="themeToggle" type="button">☀ Paper</button>
+    </div>
+  </header>
+
+  <main class="read-wrap" style="padding-top:116px;padding-bottom:60px;">
+    <div class="reveal">
+      <span class="eyebrow">Deployment Playbook · GitHub &amp; Hostinger</span>
+      <h1 class="display-h1" style="font-size:clamp(2.5rem,6vw,4.4rem);">Ship Live in <em>3 Minutes</em>.</h1>
+      <p class="lead">Built with clean multi-file HTML, dedicated <code>scroll-ux.css</code>, and zero-dependency JavaScript — no fragile Node build steps required on Hostinger or GitHub Pages.</p>
+    </div>
+
+    <div class="editorial-note reveal">
+      <div class="note-kicker">Clean Repository &amp; public_html Tree</div>
+      <pre style="margin:8px 0 0;">/
+├── index.html                   # Uncluttered scrollytelling portal
+├── style.css                    # Obsidian & Editorial Paper design system
+├── scroll-ux.css                # Scroll-driven animations, sticky split & glass dock
+├── main.js                      # ⌘K Command Palette, progress & quizzes
+├── hostinger-guide.html         # This deployment playbook
+├── .htaccess                    # Hostinger HTTPS, caching & GZIP
+├── subjects/                    # 7 distraction-free subject reading rooms
+│   ├── financial-statements.html
+│   ├── business-statistics.html
+│   ├── marketing-fundamentals.html
+│   ├── entrepreneurship.html
+│   ├── creative-mindset.html
+│   ├── business-communication.html
+│   └── evolution-of-business.html
+└── sources/                     # 22 dedicated redirect pages + index
+    ├── index.html
+    ├── iimb-fy1-notebooklm.html
+    └── ... (all 22 cited source files)</pre>
+    </div>
+
+    <section class="chapter-module reveal" id="github">
+      <span class="module-num">Route 01 · Recommended</span>
+      <h2 class="module-title">Push to GitHub → Auto-Deploy to Hostinger</h2>
+      <ol>
+        <li><strong>Unzip locally:</strong> Extract <code>iimb-dbe-term1-sleek-v2.zip</code> so <code>index.html</code>, <code>subjects/</code>, and <code>sources/</code> sit directly in your folder.</li>
+        <li><strong>Upload to GitHub:</strong> Create a new repository on <code>github.com</code> (leave <em>Add a README</em> unchecked). Either drag-and-drop all extracted files via <em>uploading an existing file</em> (enable hidden files to include <code>.htaccess</code>), or push via terminal:
+          <pre>git init
+git add .
+git commit -m "Launch sleek IIMB DBE Term 1 study portal"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git push -u origin main</pre>
+        </li>
+        <li><strong>Connect Hostinger hPanel:</strong> Open <strong>Websites → Manage → Advanced → GIT</strong> → click <strong>Connect with GitHub</strong> → select your repo, branch <code>main</code>, root directory (<code>public_html</code>) → click <strong>Deploy</strong>.</li>
+        <li><strong>Enable HTTPS:</strong> Go to <strong>Security → SSL</strong> → install Let's Encrypt SSL and enable <strong>Force HTTPS</strong>.</li>
+      </ol>
+    </section>
+
+    <section class="chapter-module reveal" id="zip">
+      <span class="module-num">Route 02 · Direct hPanel Upload</span>
+      <h2 class="module-title">Upload ZIP Directly via Hostinger File Manager</h2>
+      <ol>
+        <li>Log in to <code>hpanel.hostinger.com</code> → <strong>Websites → Manage → Files → File Manager</strong> → open <code>public_html</code>.</li>
+        <li>Delete any placeholder <code>default.php</code> file.</li>
+        <li>Click <strong>Upload → File</strong> → select <code>iimb-dbe-term1-sleek-v2.zip</code>.</li>
+        <li>Right-click the ZIP → <strong>Extract</strong> → set destination to <code>.</code> (single dot) so <code>index.html</code> unpacks right inside <code>public_html/</code>.</li>
+      </ol>
+    </section>
+
+    <section class="chapter-module reveal" id="pages">
+      <span class="module-num">Route 03 · Free Instant Preview</span>
+      <h2 class="module-title">Host Free on GitHub Pages</h2>
+      <p>In your GitHub repo → <strong>Settings → Pages</strong> → Source: <strong>Deploy from a branch</strong> → Branch: <code>main</code> / <code>(root)</code> → Save. Your live URL goes active in 1–2 minutes.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>IIM Bangalore BBA (DBE) · Term 1 Editorial Study Companion</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="sources/iimb-fy1-notebooklm.html">40 NotebookLM Masterlinks</a>
+        <a href="sources/index.html">All 22 Cited Source Files</a>
+        <a href="hostinger-guide.html">GitHub &amp; Hostinger Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="glass-dock"><a class="dock-item" href="index.html">← Home</a><span class="dock-sep"></span><a class="dock-item" href="#github">GitHub → Hostinger</a><a class="dock-item" href="#zip">Direct ZIP</a><a class="dock-item" href="#pages">GitHub Pages</a></nav>
+
+  <!-- ⌘K Command Palette -->
+  <div class="cmd-overlay" id="cmdOverlay" role="dialog" aria-modal="true" aria-label="Quick Search">
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <span style="color:var(--accent);">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Jump to any subject, formula, case, or source file..." autocomplete="off">
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
