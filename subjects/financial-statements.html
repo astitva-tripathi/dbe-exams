@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Statements &amp; Business Performance — IIMB BBA (DBE) Term 1</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../scroll-ux.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="scroll-progress-track"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+  <header class="nav-bar">
+    <a class="wordmark" href="../index.html">
+      <span class="wordmark-dot"></span>
+      <span>IIMB DBE · Term 1</span>
+    </a>
+    <nav class="nav-center">
+      <a class="nav-text-link" href="../index.html#deck">Subjects</a>
+      <a class="nav-text-link" href="../index.html#roadmap">Zero-Start Plan</a>
+      <a class="nav-text-link" href="../sources/iimb-fy1-notebooklm.html">40 NotebookLMs</a>
+      <a class="nav-text-link" href="../sources/index.html">Sources</a>
+      <a class="nav-text-link" href="../hostinger-guide.html">Deploy</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill-btn" type="button" data-open-cmd>Search <span class="kbd">⌘K</span></button>
+      <button class="pill-btn" id="themeToggle" type="button">☀ Paper</button>
+    </div>
+  </header>
+
+  <aside class="reading-rail" aria-label="Module Progress"><a class="rail-dot" href="#fsbp-1" title="Accounting Mechanics, Debits &amp; Credits"></a>
+<a class="rail-dot" href="#fsbp-2" title="Preparing P&amp;L, Balance Sheet, Cash Flow &amp; Adjustments"></a>
+<a class="rail-dot" href="#fsbp-3" title="The 10 Core Accounting Concepts"></a>
+<a class="rail-dot" href="#fsbp-4" title="Revenue Recognition &amp; Provisions"></a>
+<a class="rail-dot" href="#fsbp-5" title="Inventory Accounting &amp; Valuation (FIFO, LIFO, Weighted Avg)"></a>
+<a class="rail-dot" href="#fsbp-6" title="Fixed Assets &amp; Depreciation (SLM, WDV, Units, SYD)"></a>
+<a class="rail-dot" href="#fsbp-7" title="Reading Real Company Statements"></a>
+<a class="rail-dot" href="#fsbp-8" title="Assessing Performance: Common-Size, Trend &amp; Ratios"></a></aside>
+
+  <main class="read-wrap" style="padding-top:116px;padding-bottom:60px;" data-glow-a="rgba(229, 181, 103, 0.12)">
+    <div class="reveal">
+      <span class="eyebrow">Chapter 01 · FA11x · 8 Modules</span>
+      <h1 class="display-h1" style="font-size:clamp(2.5rem,6vw,4.3rem);">Financial Statements &amp; Business Performance</h1>
+      <p class="lead">Decode any company&#x27;s financial health from scratch — no commerce background required.</p>
+    </div>
+
+    <section class="editorial-note reveal" id="story">
+      <div class="note-kicker">Zero-Background Story · The College Fest Bracelet Stall</div>
+      <p style="margin:0;">You launch a fest stall with ₹1,000, buy 10 handmade bracelets at ₹40 each (₹400), and sell 6 for ₹100 each (₹600). Your <strong>P&amp;L</strong> asks if you earned profit (₹600 − ₹240 cost of 6 sold = ₹360). Your <strong>Balance Sheet</strong> is a snapshot of what you own vs owe right now (Cash + 4 unsold bracelets = Capital + Profit). Your <strong>Cash Flow Statement</strong> tracks actual rupees entering and leaving the box. If a rival stall holds ₹5,000 only because it borrowed ₹4,000, reading all three statements together reveals the truth.</p>
+    </section>
+
+    
+        <section class="chapter-module reveal" id="fsbp-1">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 01</span>
+              <h2 class="module-title">Accounting Mechanics, Debits &amp; Credits</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-1"> Mark done</label>
+          </div>
+          
+              <p>Every business transaction touches at least two accounts so the fundamental equation never breaks: <code>Assets = Liabilities + Equity</code> (expanded: <code>Capital + Revenue − Expenses − Dividends</code>).</p>
+              <div class="editorial-note good">
+                <div class="note-kicker">Memory Anchor · DEAD CLIC</div>
+                <p style="margin:0;"><strong>D</strong>ebits increase <strong>E</strong>xpenses, <strong>A</strong>ssets, <strong>D</strong>rawings. &nbsp;|&nbsp; <strong>C</strong>redits increase <strong>L</strong>iabilities, <strong>I</strong>ncome, <strong>C</strong>apital. Traditional Golden Rules: Personal (Dr Receiver / Cr Giver), Real (Dr comes in / Cr goes out), Nominal (Dr Expenses / Cr Incomes).</p>
+              </div>
+              <p><strong>Bookkeeping Flow:</strong> Source Evidence → Journal → Ledger → Trial Balance → Adjustments → Financial Statements.</p>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-2">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 02</span>
+              <h2 class="module-title">Preparing P&amp;L, Balance Sheet, Cash Flow &amp; Adjustments</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-2"> Mark done</label>
+          </div>
+          
+              <ul>
+                <li><strong>Accrual vs Cash:</strong> Record revenue when <em>earned</em> and expense when <em>incurred</em>, regardless of cash movement.</li>
+                <li><strong>Prepaid Expense:</strong> Paid upfront (e.g., annual rent) → Asset. <strong>Outstanding Expense:</strong> Incurred but unpaid (March salary paid in April) → Liability.</li>
+                <li><strong>Closing Stock:</strong> Unsold inventory reduces Material Consumed and sits as a Current Asset.</li>
+                <li><strong>Depreciation (Non-Cash):</strong> <code>Dr. Depreciation Expense | Cr. Accumulated Depreciation (Contra-Asset)</code>.</li>
+                <li><strong>FVTPL:</strong> Short-term trading assets revalued at Fair Value Through Profit &amp; Loss.</li>
+              </ul>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-3">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 03</span>
+              <h2 class="module-title">The 10 Core Accounting Concepts</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-3"> Mark done</label>
+          </div>
+          
+              <div class="table-shell"><table>
+                <thead><tr><th>Concept</th><th>Plain-English Rule</th><th>Classic Exam Trigger</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Entity</strong></td><td>Owner and business are legally/financially separate.</td><td>Owner's capital is a liability; personal withdrawals are Drawings.</td></tr>
+                  <tr><td><strong>Money Measurement</strong></td><td>Record only items expressible in currency.</td><td>Employee morale or internal brand equity is NOT recorded.</td></tr>
+                  <tr><td><strong>Going Concern</strong></td><td>Assume indefinite ongoing operations.</td><td>Depreciate over useful life instead of liquidation values.</td></tr>
+                  <tr><td><strong>Historical Cost</strong></td><td>Record assets initially at purchase cost.</td><td>Land bought at ₹10L enters books at ₹10L.</td></tr>
+                  <tr><td><strong>Dual Aspect</strong></td><td>Every debit equals a credit.</td><td>Keeps A = L + E balanced.</td></tr>
+                  <tr><td><strong>Periodicity</strong></td><td>Divide life into fixed reporting periods.</td><td>Annual accounts (Apr–Mar).</td></tr>
+                  <tr><td><strong>Matching</strong></td><td>Match expenses to the period's related revenue.</td><td>COGS, depreciation, warranty provisions.</td></tr>
+                  <tr><td><strong>Prudence</strong></td><td>Book probable losses now; never anticipate gains.</td><td>Inventory at Lower of Cost or NRV; Doubtful debt provision.</td></tr>
+                  <tr><td><strong>Consistency</strong></td><td>Keep policies uniform year-to-year.</td><td>Stick to FIFO or SLM unless disclosed legally.</td></tr>
+                  <tr><td><strong>Materiality</strong></td><td>Expense trivial items; disclose material ones.</td><td>Pens &amp; waste bins expensed immediately even if life &gt; 1 yr.</td></tr>
+                </tbody>
+              </table></div>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-4">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 04</span>
+              <h2 class="module-title">Revenue Recognition &amp; Provisions</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-4"> Mark done</label>
+          </div>
+          
+              <p>A Purchase Order creates <em>no</em> revenue. An Advance creates a <em>Liability</em>. Revenue is recognized only when performance obligations are fulfilled, consideration is measurable, and collection is reasonably certain.</p>
+              <div class="table-shell"><table>
+                <thead><tr><th>Method</th><th>Recognition Timing</th><th>Best Fit</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Delivery</strong></td><td>At delivery / transfer of risk &amp; reward</td><td>Standard retail &amp; manufacturing</td></tr>
+                  <tr><td><strong>POCM</strong></td><td>Pro-rata: <code>Cost Incurred ÷ Total Est. Cost</code></td><td>Long-term construction (reliable estimates)</td></tr>
+                  <tr><td><strong>Completed Contract</strong></td><td>100% only at completion (interim in WIP)</td><td>Uncertain long-term contracts</td></tr>
+                  <tr><td><strong>Cost-First Recovery</strong></td><td>Only once Cumulative Cash ≥ Total Cost</td><td>High-risk ventures</td></tr>
+                  <tr><td><strong>Instalment</strong></td><td>Pro-rata as cash instalments arrive</td><td>High default risk</td></tr>
+                  <tr><td><strong>Consignment</strong></td><td>Only when agent sells to 3rd party</td><td>Distributor / consignment models</td></tr>
+                </tbody>
+              </table></div>
+              <p><strong>Warranty Repair Entry:</strong> When utilizing spare parts for a warranty repair, reduce <code>Inventory</code> (Asset ↓) and reduce <code>Provision for Warranty</code> (Liability ↓).</p>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-5">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 05</span>
+              <h2 class="module-title">Inventory Accounting &amp; Valuation (FIFO, LIFO, Weighted Avg)</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-5"> Mark done</label>
+          </div>
+          
+              <div class="editorial-note formula">
+                <div class="note-kicker">Core Inventory Equations</div>
+                <p style="margin:0;"><code>COGS = Opening Stock + Net Purchases − Closing Stock</code><br>
+                <code>Weighted Avg Unit Cost = Total Cost Available ÷ Total Units Available</code><br>
+                <code>Valuation Rule (Prudence) = Lower of Cost or NRV</code> (where <code>NRV = Selling Price − Completion − Selling Costs</code>)</p>
+              </div>
+              <div class="table-shell"><table>
+                <thead><tr><th>During Rising Prices (Inflation)</th><th>FIFO</th><th>LIFO*</th><th>Weighted Avg</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>COGS</strong></td><td>Lowest</td><td>Highest</td><td>Moderate</td></tr>
+                  <tr><td><strong>Closing Inventory</strong></td><td>Highest</td><td>Lowest</td><td>Moderate</td></tr>
+                  <tr><td><strong>Net Profit &amp; Tax</strong></td><td><strong>Highest</strong></td><td>Lowest</td><td>Moderate</td></tr>
+                </tbody>
+              </table></div>
+              <p><em>*LIFO is prohibited under Ind AS &amp; IFRS</em> (allowed under US GAAP) but tested conceptually. <strong>Worked PYQ:</strong> 150 @ ₹25 + 250 @ ₹35 = 400 units (₹12,500) → Weighted Avg ₹31.25. Sell 320 → 80 left × ₹31.25 = <strong>₹2,500</strong>.</p>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-6">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 06</span>
+              <h2 class="module-title">Fixed Assets &amp; Depreciation (SLM, WDV, Units, SYD)</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-6"> Mark done</label>
+          </div>
+          
+              <p>Tangible finite assets → <strong>Depreciation</strong> (Land is NOT depreciated). Intangibles → <strong>Amortisation</strong>. Natural resources → <strong>Depletion</strong>.</p>
+              <ul>
+                <li><strong>Straight Line (SLM):</strong> <code>(Cost − Salvage) ÷ Useful Life</code> — same expense every year.</li>
+                <li><strong>Written Down Value (WDV):</strong> <code>Opening Book Value × Rate%</code> — front-loaded expense.</li>
+                <li><strong>Units of Production:</strong> <code>(Cost − Salvage) × (Actual Output ÷ Lifetime Output)</code>.</li>
+                <li><strong>Sum of Years' Digits (SYD):</strong> <code>(Remaining Life ÷ [N(N+1)/2]) × (Cost − Salvage)</code>.</li>
+                <li><strong>Worked Check:</strong> ₹1,20,000 machine, ₹20,000 salvage, 5-yr life → SLM = ₹20,000/yr (BV after 2 yrs = ₹80,000). At 20% WDV, BV after 2 yrs = <code>1,20,000 × 0.8² = ₹76,800</code>.</li>
+              </ul>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-7">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 07</span>
+              <h2 class="module-title">Reading Real Company Statements</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-7"> Mark done</label>
+          </div>
+          
+              <ul>
+                <li><strong>Snapshot vs Movie:</strong> Balance Sheet = point-in-time snapshot; P&amp;L and Cash Flow = period-long movies.</li>
+                <li><strong>Consolidated vs Standalone:</strong> Consolidated merges parent + subsidiaries (&gt;50% stake) and displays <strong>Non-Controlling Interest</strong>.</li>
+                <li><strong>Bonus Shares:</strong> Shift reserves to share capital and raise share count, but bring in <strong>zero cash</strong>.</li>
+                <li><strong>Notes to Accounts:</strong> Always check policies, contingent liabilities, and related-party disclosures.</li>
+              </ul>
+            
+        </section>
+        <section class="chapter-module reveal" id="fsbp-8">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 08</span>
+              <h2 class="module-title">Assessing Performance: Common-Size, Trend &amp; Ratios</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="fsbp-8"> Mark done</label>
+          </div>
+          
+              <p><strong>Common-Size Bases:</strong> Balance Sheet sets Total Assets = 100; Income Statement sets Total Income (Sales) = 100. <strong>Trend Analysis</strong> sets base year = 100.</p>
+              <div class="table-shell"><table>
+                <thead><tr><th>Lens</th><th>Key Ratios</th><th>Formula</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Liquidity</strong></td><td>Current / Quick</td><td><code>CA ÷ CL</code> &nbsp;|&nbsp; <code>Liquid Assets ÷ CL</code></td></tr>
+                  <tr><td><strong>Solvency</strong></td><td>Debt-Equity / Interest Cov.</td><td><code>Debt ÷ Equity</code> &nbsp;|&nbsp; <code>EBIT ÷ Interest</code></td></tr>
+                  <tr><td><strong>Profitability</strong></td><td>Gross / Net Margin</td><td><code>GP ÷ Sales</code> &nbsp;|&nbsp; <code>PAT ÷ Sales</code></td></tr>
+                  <tr><td><strong>Efficiency</strong></td><td>Inv Days / Rec Days</td><td><code>(Avg Inv ÷ COGS)×365</code> &nbsp;|&nbsp; <code>(Avg Rec ÷ Sales)×365</code></td></tr>
+                  <tr><td><strong>Returns</strong></td><td>ROTA / ROCE / ROE</td><td><code>EBIT ÷ Assets</code> &nbsp;|&nbsp; <code>EBIT ÷ Cap Emp</code> &nbsp;|&nbsp; <code>PAT ÷ Equity</code></td></tr>
+                </tbody>
+              </table></div>
+              <div class="editorial-note trap">
+                <div class="note-kicker">Exam Trap · Liquidity ≠ Profitability</div>
+                <p style="margin:0;">A profitable firm can still go bankrupt from cash crunch. Trace ROE upstream via the <strong>River Analogy</strong>: ROE ← ROCE + Debt Leverage ← ROTA + Payables ← Asset Turnover × Margin.</p>
+              </div>
+            
+        </section>
+    
+        <section class="chapter-module reveal" id="notebooks">
+          <span class="module-num">Direct AI Workspaces</span>
+          <h2 class="module-title" style="margin-bottom:14px;">NotebookLM Masterlinks</h2>
+          <div class="nlm-strip"><a class="nlm-link" href="https://notebooklm.google.com/notebook/326c311c-3770-40e7-b3c7-fb068e653e7e" target="_blank" rel="noopener noreferrer">✦ M1 · Accounting Mechanics &amp; Dr/Cr ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/1fda3dfc-b339-4093-b32b-47ef2ce87d03" target="_blank" rel="noopener noreferrer">✦ M2 · Three Financial Statements ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/d452728d-5e1b-4301-aee1-fb158b3cd8b2" target="_blank" rel="noopener noreferrer">✦ M3 · Core Accounting Concepts ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/d5b3bbb0-745b-4d0f-8f9e-9118d2fb7661" target="_blank" rel="noopener noreferrer">✦ M4 · Revenue Recognition ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/0ddb9e88-c10e-46f1-8ff2-d46a1b26922c" target="_blank" rel="noopener noreferrer">✦ M5 · Inventory Valuation ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/5e0134e3-b955-43f2-af0b-b9f8738f2e86" target="_blank" rel="noopener noreferrer">✦ M6 · Fixed Assets &amp; Depreciation ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/65ff2aee-210d-4287-8bc6-dd0e56ed33c1" target="_blank" rel="noopener noreferrer">✦ M7 · Reading Real Statements ↗</a>
+<a class="nlm-link" href="https://notebooklm.google.com/notebook/77f84354-a5dd-48c8-8e89-a11ca0dc42b8" target="_blank" rel="noopener noreferrer">✦ M8 · Financial Ratio Analysis ↗</a></div>
+        </section>
+    
+        <section class="quiz-studio reveal" id="practice">
+          <span class="eyebrow">Active Recall · Instant Check</span>
+          <h2 class="editorial-h2" style="font-size:2rem;margin-bottom:6px;">Test Your Understanding</h2>
+          
+            <div class="quiz-item" data-correct="0" data-exp="In inflation, FIFO puts older, cheaper unit costs into COGS, keeping COGS lowest and reported profit highest.">
+              <p>1. When raw material prices rise steadily, which inventory method produces the highest reported net profit?</p>
+              <div class="quiz-grid"><button class="quiz-btn" type="button">FIFO (First-In, First-Out)</button>
+<button class="quiz-btn" type="button">LIFO (Last-In, First-Out)</button>
+<button class="quiz-btn" type="button">Weighted Average</button>
+<button class="quiz-btn" type="button">Specific Identification</button></div>
+              <div class="quiz-explain"></div>
+            </div>
+            <div class="quiz-item" data-correct="2" data-exp="Spare parts leave Inventory (Asset ↓) and the pre-created Provision for Warranty Liability is utilized (Liability ↓).">
+              <p>2. A company repairs a defective product under warranty using parts from stock. Which two accounts adjust?</p>
+              <div class="quiz-grid"><button class="quiz-btn" type="button">Warranty Expense &amp; Cash</button>
+<button class="quiz-btn" type="button">Inventory &amp; Warranty Expense</button>
+<button class="quiz-btn" type="button">Inventory &amp; Provision for Warranty</button>
+<button class="quiz-btn" type="button">Sales Revenue &amp; Receivables</button></div>
+              <div class="quiz-explain"></div>
+            </div>
+        </section>
+
+    <div class="reveal" style="margin-top:32px;">
+      <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="../sources/fsbp-beginner-guide.html">↗ 412-Q Beginner Guide</a>
+<a class="cite-link" href="../sources/fsbp-notes.html">↗ FA11x Course Notes</a>
+<a class="cite-link" href="../sources/fsbp-quiz.html">↗ FA11x Quiz Bank</a>
+<a class="cite-link" href="../sources/iimb-fy1-notebooklm.html">↗ Masterlink PDF</a></div>
+    </div>
+
+    <div class="reveal" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);">
+      <a class="pill-btn" href="../index.html#chapters">← All Chapters</a>
+      <a class="pill-btn solid" href="business-statistics.html">Continue to 02 · Business Statistics →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>IIM Bangalore BBA (DBE) · Term 1 Editorial Study Companion</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../sources/iimb-fy1-notebooklm.html">40 NotebookLM Masterlinks</a>
+        <a href="../sources/index.html">All 22 Cited Source Files</a>
+        <a href="../hostinger-guide.html">GitHub &amp; Hostinger Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  
+    <nav class="glass-dock" aria-label="Chapter Navigation">
+      <a class="dock-item" href="../index.html">← Home</a>
+      <span class="dock-sep"></span>
+      <a class="dock-item" href="#story">Story</a>
+      <a class="dock-item" href="#fsbp-1">Modules</a>
+      <a class="dock-item" href="#practice">Quiz</a>
+      <span class="dock-sep"></span>
+      <span class="dock-progress" data-global-progress>0%</span>
+      <a class="dock-item" href="business-statistics.html">Next: 02 · Business Statistics →</a>
+    </nav>
+
+  <!-- ⌘K Command Palette -->
+  <div class="cmd-overlay" id="cmdOverlay" role="dialog" aria-modal="true" aria-label="Quick Search">
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <span style="color:var(--accent);">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Jump to any subject, formula, case, or source file..." autocomplete="off">
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <script src="../main.js"></script>
+</body>
+</html>

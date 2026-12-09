@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Statistics for Entrepreneurs I — IIMB BBA (DBE) Term 1</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../scroll-ux.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="scroll-progress-track"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+  <header class="nav-bar">
+    <a class="wordmark" href="../index.html">
+      <span class="wordmark-dot"></span>
+      <span>IIMB DBE · Term 1</span>
+    </a>
+    <nav class="nav-center">
+      <a class="nav-text-link" href="../index.html#deck">Subjects</a>
+      <a class="nav-text-link" href="../index.html#roadmap">Zero-Start Plan</a>
+      <a class="nav-text-link" href="../sources/iimb-fy1-notebooklm.html">40 NotebookLMs</a>
+      <a class="nav-text-link" href="../sources/index.html">Sources</a>
+      <a class="nav-text-link" href="../hostinger-guide.html">Deploy</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill-btn" type="button" data-open-cmd>Search <span class="kbd">⌘K</span></button>
+      <button class="pill-btn" id="themeToggle" type="button">☀ Paper</button>
+    </div>
+  </header>
+
+  <aside class="reading-rail" aria-label="Module Progress"><a class="rail-dot" href="#bse-1" title="Descriptive Statistics: Data, Visuals, Spread &amp; Outliers"></a>
+<a class="rail-dot" href="#bse-2" title="Probability, Bayes, Random Variables &amp; Portfolios"></a>
+<a class="rail-dot" href="#bse-3" title="Discrete Distributions: Bernoulli, Binomial &amp; Poisson (~32% Exam Weight)"></a>
+<a class="rail-dot" href="#bse-4" title="Continuous Distributions: Uniform, Exponential &amp; Normal"></a></aside>
+
+  <main class="read-wrap" style="padding-top:116px;padding-bottom:60px;" data-glow-a="rgba(96, 165, 250, 0.13)">
+    <div class="reveal">
+      <span class="eyebrow">Chapter 02 · DS11x_B2 · 4 Modules</span>
+      <h1 class="display-h1" style="font-size:clamp(2.5rem,6vw,4.3rem);">Business Statistics for Entrepreneurs I</h1>
+      <p class="lead">Turn raw noise into business decisions in four steps: describe, weigh chance, count, and measure.</p>
+    </div>
+
+    <section class="editorial-note reveal" id="story">
+      <div class="note-kicker">Zero-Background Story · The Entire Syllabus in Four Words</div>
+      <p style="margin:0;">Your D2C snack brand fulfilled 5,000 orders last month. Nobody can read 5,000 rows — you summarize them. <strong>Module 1 describes</strong> what happened, <strong>Module 2 weighs chance</strong> (probability &amp; uncertainty), <strong>Module 3 counts</strong> whole-number outcomes (orders, clicks, defects), and <strong>Module 4 measures</strong> continuous quantities (delivery minutes, revenue, weights).</p>
+    </section>
+
+    
+        <section class="chapter-module reveal" id="bse-1">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 01</span>
+              <h2 class="module-title">Descriptive Statistics: Data, Visuals, Spread &amp; Outliers</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="bse-1"> Mark done</label>
+          </div>
+          
+              <ul>
+                <li><strong>Scales (Classify by Meaning!):</strong> Qualitative = <em>Nominal</em> (labels) &amp; <em>Ordinal</em> (ranked). Quantitative = <em>Interval</em> (equal gaps, arbitrary zero: °C) &amp; <em>Ratio</em> (true zero: ₹ sales). Version numbers (Windows 10 vs 11) aren't automatically ordinal!</li>
+                <li><strong>Structure:</strong> <em>Cross-sectional</em> = a photograph (many elements, one time); <em>Time-series</em> = a video (one business across multiple periods).</li>
+                <li><strong>Visuals:</strong> <strong>Histogram</strong> = touching bars for numeric intervals (shows skewness); <strong>Bar chart</strong> = separated bars for categories; <strong>Scatterplot</strong> = paired numeric variables (shows pattern, NEVER proves causation).</li>
+                <li><strong>Centre &amp; Skewness:</strong> Right-skewed → <code>Mean &gt; Median</code> (use Median!). Left-skewed → <code>Mean &lt; Median</code>.</li>
+                <li><strong>Spread &amp; Outlier Fences:</strong> <code>IQR = Q3 − Q1</code>; Sample Variance divides by <code>(n − 1)</code>; <code>CV = (s ÷ x̄)×100</code> compares relative spread. Fences: <code>Q1 − 1.5×IQR</code> and <code>Q3 + 1.5×IQR</code>. <em>An outlier flag is a question, not a verdict — investigate before deleting!</em></li>
+              </ul>
+            
+        </section>
+        <section class="chapter-module reveal" id="bse-2">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 02</span>
+              <h2 class="module-title">Probability, Bayes, Random Variables &amp; Portfolios</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="bse-2"> Mark done</label>
+          </div>
+          
+              <div class="editorial-note formula">
+                <div class="note-kicker">Core Probability &amp; Portfolio Rules</div>
+                <p style="margin:0;">
+                  • <code>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</code> &nbsp;|&nbsp; Independent iff <code>P(A ∩ B) = P(A)·P(B)</code>.<br>
+                  • <strong>Bayes:</strong> <code>P(A|B) = [P(B|A)·P(A)] / P(B)</code> (Prior → Posterior).<br>
+                  • <strong>Linear Transform (Y = aX + b):</strong> Shifting (+b) moves Mean only; Scaling (×a) multiplies SD by <code>|a|</code> and Variance by <code>a²</code>.<br>
+                  • <strong>2-Asset Portfolio:</strong> <code>Var = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂</code> (negative ρ lowers risk).<br>
+                  • <strong>iid Sum vs Average:</strong> Sum SD = <code>√n·σ</code>; Average SD = <code>σ ÷ √n</code> (quadruple n to halve SD!).
+                </p>
+              </div>
+              <div class="editorial-note trap">
+                <div class="note-kicker">Classic Exam Trap</div>
+                <p style="margin:0;"><strong>Mutually exclusive ≠ Independent!</strong> If A and B can't happen together, knowing A occurred forces P(B|A) = 0 — making them strongly <em>dependent</em>.</p>
+              </div>
+            
+        </section>
+        <section class="chapter-module reveal" id="bse-3">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 03</span>
+              <h2 class="module-title">Discrete Distributions: Bernoulli, Binomial &amp; Poisson (~32% Exam Weight)</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="bse-3"> Mark done</label>
+          </div>
+          
+              <div class="table-shell"><table>
+                <thead><tr><th>Model</th><th>When to Pick It</th><th>PMF</th><th>Mean &amp; SD</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Bernoulli(p)</strong></td><td>Single yes/no trial</td><td><code>p</code> or <code>1−p</code></td><td><code>μ = p</code>, <code>σ = √(pq)</code></td></tr>
+                  <tr><td><strong>Binomial(n, p)</strong></td><td>Fixed <code>n</code> independent trials, constant <code>p</code></td><td><code>C(n,y)p^y(1−p)^(n−y)</code></td><td><code>μ = np</code>, <code>σ = √(npq)</code></td></tr>
+                  <tr><td><strong>Poisson(Λ)</strong></td><td>Event counts in fixed time/space</td><td><code>e^(−Λ)·Λ^y / y!</code></td><td><strong>Mean = Var = Λ</strong>, <code>σ = √Λ</code></td></tr>
+                </tbody>
+              </table></div>
+              <ul>
+                <li><strong>Complement Shortcut:</strong> "At least k" → <code>1 − P(Y ≤ k − 1)</code>.</li>
+                <li><strong>Poisson Rate Scaling:</strong> Always adjust <code>Λ = λ × interval</code> (e.g., 10/hr → 30 min gives Λ = 5).</li>
+                <li><strong>Binomial → Poisson Limit:</strong> Large n, tiny p → approximate with Poisson <code>Λ = np</code>.</li>
+              </ul>
+            
+        </section>
+        <section class="chapter-module reveal" id="bse-4">
+          <div class="module-head">
+            <div>
+              <span class="module-num">Module 04</span>
+              <h2 class="module-title">Continuous Distributions: Uniform, Exponential &amp; Normal</h2>
+            </div>
+            <label class="done-toggle"><input class="mod-done-input" type="checkbox" data-mod-id="bse-4"> Mark done</label>
+          </div>
+          
+              <p>For any continuous RV, exact point probability is zero: <code>P(X = c) = 0</code>, so <code>P(X ≤ c) = P(X &lt; c)</code>.</p>
+              <div class="table-shell"><table>
+                <thead><tr><th>Model</th><th>Scenario</th><th>Key Formulas</th><th>Mean &amp; SD</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Uniform U(L, U)</strong></td><td>Equally likely on [L, U]</td><td><code>P(a&lt;X&lt;b) = (b−a)/(U−L)</code>; Percentile: <code>L + k(U−L)</code></td><td><code>(L+U)/2</code>, <code>(U−L)/√12</code></td></tr>
+                  <tr><td><strong>Exponential(λ)</strong></td><td>Waiting time between Poisson events</td><td><code>P(X &gt; x) = e^(−λx)</code> · <strong>Memoryless!</strong></td><td><strong>Mean = SD = 1/λ</strong></td></tr>
+                  <tr><td><strong>Normal N(μ, σ²)</strong></td><td>Bell-shaped real-world data</td><td><code>Z = (X−μ)/σ</code> · 68.3 / 95.4 / 99.7% rule</td><td><code>μ</code>, <code>σ</code> (90% CI: Z=1.645)</td></tr>
+                </tbody>
+              </table></div>
+              <p><strong>Normal Approx. to Binomial:</strong> Valid when <code>np ≥ 5</code> and <code>nq ≥ 5</code>; always apply <strong>±0.5 continuity correction</strong>. Prof. Ananth's official formula sheet also prints χ², Student-t, and F — keep as reference only (not tested in BSE-1 PYQs).</p>
+            
+        </section>
+    
+    
+        <section class="quiz-studio reveal" id="practice">
+          <span class="eyebrow">Active Recall · Instant Check</span>
+          <h2 class="editorial-h2" style="font-size:2rem;margin-bottom:6px;">Test Your Understanding</h2>
+          
+            <div class="quiz-item" data-correct="1" data-exp="Average SD shrinks by √n: 12 ÷ √9 = 12 ÷ 3 = ₹4.00.">
+              <p>1. Each iid order has Mean = ₹100 and SD = ₹12. What is the SD of the AVERAGE of 9 orders?</p>
+              <div class="quiz-grid"><button class="quiz-btn" type="button">₹1.33</button>
+<button class="quiz-btn" type="button">₹4.00</button>
+<button class="quiz-btn" type="button">₹12.00</button>
+<button class="quiz-btn" type="button">₹36.00</button></div>
+              <div class="quiz-explain"></div>
+            </div>
+            <div class="quiz-item" data-correct="2" data-exp="Counts in a fixed window follow Poisson; rescale rate Λ = 4/hr × 0.5 hr = 2.">
+              <p>2. A café averages 4 orders/hour. Which distribution models the NUMBER of orders in the next 30 minutes?</p>
+              <div class="quiz-grid"><button class="quiz-btn" type="button">Exponential with λ = 4</button>
+<button class="quiz-btn" type="button">Poisson with Λ = 4</button>
+<button class="quiz-btn" type="button">Poisson with Λ = 2</button>
+<button class="quiz-btn" type="button">Uniform(0, 30)</button></div>
+              <div class="quiz-explain"></div>
+            </div>
+        </section>
+
+    <div class="reveal" style="margin-top:32px;">
+      <div class="cite-strip"><span class="cite-caption">Cited Sources</span><a class="cite-link" href="../sources/bse-beginner-guide.html">↗ 217-PYQ Beginner Guide</a>
+<a class="cite-link" href="../sources/bse-master-guide.html">↗ BSE Master Guide</a>
+<a class="cite-link" href="../sources/bse-formulas-examples.html">↗ Formulas + Examples</a>
+<a class="cite-link" href="../sources/bse-official-formulae.html">↗ Official Formula Sheet</a>
+<a class="cite-link" href="../sources/bse-notes-handwritten.html">↗ Handwritten Notes &amp; Maps</a>
+<a class="cite-link" href="../sources/bse-quizzes-pyqs.html">↗ Mid-Term &amp; 2026 PYQs</a></div>
+    </div>
+
+    <div class="reveal" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);">
+      <a class="pill-btn" href="../index.html#chapters">← All Chapters</a>
+      <a class="pill-btn solid" href="marketing-fundamentals.html">Continue to 03 · Marketing Fundamentals →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>IIM Bangalore BBA (DBE) · Term 1 Editorial Study Companion</span>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../sources/iimb-fy1-notebooklm.html">40 NotebookLM Masterlinks</a>
+        <a href="../sources/index.html">All 22 Cited Source Files</a>
+        <a href="../hostinger-guide.html">GitHub &amp; Hostinger Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  
+    <nav class="glass-dock" aria-label="Chapter Navigation">
+      <a class="dock-item" href="../index.html">← Home</a>
+      <span class="dock-sep"></span>
+      <a class="dock-item" href="#story">Story</a>
+      <a class="dock-item" href="#bse-1">Modules</a>
+      <a class="dock-item" href="#practice">Quiz</a>
+      <span class="dock-sep"></span>
+      <span class="dock-progress" data-global-progress>0%</span>
+      <a class="dock-item" href="marketing-fundamentals.html">Next: 03 · Marketing Fundamentals →</a>
+    </nav>
+
+  <!-- ⌘K Command Palette -->
+  <div class="cmd-overlay" id="cmdOverlay" role="dialog" aria-modal="true" aria-label="Quick Search">
+    <div class="cmd-box">
+      <div class="cmd-input-row">
+        <span style="color:var(--accent);">⌕</span>
+        <input id="cmdInput" type="search" placeholder="Jump to any subject, formula, case, or source file..." autocomplete="off">
+        <span class="kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <script src="../main.js"></script>
+</body>
+</html>
