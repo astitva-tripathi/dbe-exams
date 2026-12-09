@@ -9,4 +9,3 @@ A minimalist, scrollytelling study website crafted for zero-background learners,
 - `main.js` — Scroll observer, ambient glow shifting, `⌘K` Command Palette, shared `localStorage` module progress tracker, and interactive quizzes.
 - `subjects/*.html` — 7 distraction-free subject reading rooms.
 - `sources/*.html` — 22 standalone cited source redirect pages + archive index.
-- `hostinger-guide.html` — GitHub + Hostinger deployment playbook.
