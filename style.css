@@ -896,3 +896,75 @@ pre {
   margin-top: 8px;
   word-break: break-all;
 }
+
+/* ==========================================================================
+   Mobile Polish Pack (<= 768px) — Drop-in Fix
+   ========================================================================== */
+@media (max-width: 768px) {
+  html { scroll-padding-top: 76px; }
+  body { font-size: 0.95rem; line-height: 1.62; }
+
+  /* Compact single-row top bar */
+  .nav-bar { height: 58px; padding: 0 14px; }
+  .wordmark { font-size: 0.88rem; gap: 8px; }
+  .nav-right { gap: 6px; }
+  .pill-btn { padding: 7px 12px; font-size: 0.78rem; }
+  .pill-btn .kbd { display: none; }
+
+  /* Tighter container & section rhythm */
+  .wrap, .read-wrap { padding: 0 16px; }
+  .band { padding: 48px 0; }
+  main.wrap, main.read-wrap { padding-top: 84px !important; padding-bottom: 40px !important; }
+
+  /* Clean Hero without overlapping scroll cue */
+  .hero-stage { min-height: auto; padding: 92px 0 44px; }
+  .display-h1 { font-size: clamp(2.25rem, 9.5vw, 3.1rem); line-height: 1.04; margin-bottom: 16px; }
+  .editorial-h2 { font-size: clamp(1.75rem, 7vw, 2.3rem); }
+  .lead { font-size: 0.96rem; margin-bottom: 22px; }
+  .scroll-cue { display: none; }
+
+  /* Neat 2x2 hero stats grid */
+  .hero-meta-strip {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 12px;
+    margin-top: 32px;
+    padding-top: 18px;
+  }
+  .meta-stat strong { font-size: 1.55rem; }
+
+  /* Fix horizontal overflow on cards, grids & long code/filenames */
+  .clean-grid, .dl-grid { grid-template-columns: 1fr; gap: 12px; }
+  .index-card, .dl-card { padding: 18px; }
+  .dl-search-input { max-width: 100%; font-size: 16px; } /* prevents iOS zoom */
+  code { word-break: break-word; }
+
+  /* Cleaner filter pills (horizontal swipe row instead of bulky multi-row wrap) */
+  .filter-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-pill { flex-shrink: 0; }
+
+  /* Reading room spacing, tables & quiz touch targets */
+  .chapter-module { padding: 26px 0; }
+  .editorial-note { padding: 14px 16px; margin: 16px 0; }
+  .table-shell { margin: 16px 0; -webkit-overflow-scrolling: touch; }
+  th, td { padding: 9px 10px; font-size: 0.82rem; }
+  .quiz-studio { padding: 18px; border-radius: 16px; }
+  .quiz-btn { padding: 11px 13px; font-size: 0.86rem; }
+  .nlm-link, .cite-link { font-size: 0.76rem; padding: 6px 11px; }
+
+  /* Mobile-friendly ⌘K search sheet (stays above mobile keyboard) */
+  .cmd-overlay { padding: 14px 12px; }
+  .cmd-input-row { padding: 12px 14px; }
+  .cmd-input-row input { font-size: 16px; }
+  .cmd-list { max-height: 55vh; }
+
+  /* Prevent floating dock from overlapping footer links */
+  .site-footer { padding: 36px 0 96px; font-size: 0.8rem; }
+}
