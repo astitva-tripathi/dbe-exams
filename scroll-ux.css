@@ -397,3 +397,44 @@
   .reveal { opacity: 1; transform: none; filter: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ==========================================================================
+   Mobile Scroll & Dock Refinement (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* Remove blur transition on mobile for smooth 60fps scrolling */
+  .reveal {
+    filter: none;
+    transform: translateY(14px);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+  }
+
+  /* Native-feeling horizontal subject swipe deck with next-card peek */
+  .deck-header { margin-bottom: 16px; }
+  .deck-controls { display: none; }
+  .snap-rail { gap: 14px; padding: 4px 2px 14px; -webkit-overflow-scrolling: touch; }
+  .subject-tile {
+    flex: 0 0 82vw;
+    min-height: 235px;
+    padding: 22px;
+    border-radius: 18px;
+  }
+  .tile-body { margin: 18px 0 14px; }
+  .tile-body h3 { font-size: 1.55rem; }
+
+  /* Tighter scrollytelling chapter beats & roadmap cards */
+  .scrolly-chapter { padding: 40px 0; gap: 20px; }
+  .ghost-numeral { font-size: 2.8rem; margin-bottom: 6px; }
+  .story-beat, .stack-card { padding: 20px; border-radius: 16px; }
+  .stack-card h3 { font-size: 1.55rem; }
+
+  /* Sleek compact floating dock respecting phone bottom bar */
+  .glass-dock {
+    bottom: max(12px, env(safe-area-inset-bottom));
+    padding: 5px 8px;
+    gap: 2px;
+    max-width: calc(100vw - 20px);
+  }
+  .dock-item { padding: 6px 10px; font-size: 0.74rem; }
+  .dock-sep, .dock-progress { display: none; }
+}
